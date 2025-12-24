@@ -1,0 +1,305 @@
+{
+  "project_info": {
+    "name": "Nhật Nam Decor",
+    "industry": "Aluminum architectural materials and interior decoration",
+    "location": "Huế, Vietnam",
+    "style": "Minimal, premium, material-first design",
+    "color_palette": ["#0E0E0E", "#1A1A1A", "#C9AB7A", "#FFFFFF", "#B5B5B5"]
+  },
+  
+  "images_required": {
+    "total": 10,
+    "hero": 1,
+    "solutions": 4,
+    "projects": 5
+  },
+  
+  "prompts": [
+    {
+      "id": 1,
+      "filename": "hero-aluminum.jpg",
+      "section": "Hero Section",
+      "dimensions": "1920x1080px",
+      "max_size": "500KB",
+      "priority": "CRITICAL",
+      "prompt": "Professional architectural photography of a luxurious modern interior space featuring premium aluminum honeycomb ceiling panels, champagne gold aluminum accents, minimalist design, natural daylight streaming through floor-to-ceiling windows, clean lines, elegant shadows, high contrast, shot with wide-angle lens, commercial photography style, ultra-sharp details, magazine quality, color grading with dark tones and warm metallic highlights",
+      "keywords": [
+        "aluminum ceiling",
+        "honeycomb structure",
+        "modern interior",
+        "architectural photography",
+        "minimalist luxury",
+        "natural lighting",
+        "premium materials",
+        "commercial space"
+      ],
+      "style_notes": "Dark background with bright aluminum highlights, will have dark overlay applied, needs good contrast",
+      "midjourney_prompt": "professional architectural interior photography, luxury modern office lobby with champagne aluminum honeycomb ceiling, floor-to-ceiling windows, natural daylight, minimalist design, high-end materials, clean geometric lines, commercial photography, ultra-detailed, 8k, architectural digest style --ar 16:9 --v 6 --style raw",
+      "dall_e_prompt": "Ultra-realistic architectural photography of a modern luxury interior space. Feature: premium aluminum honeycomb ceiling panels in champagne gold color, minimalist design with clean lines, natural daylight from large windows, elegant commercial space, high contrast lighting, professional magazine quality, wide angle shot, 16:9 aspect ratio"
+    },
+    
+    {
+      "id": 2,
+      "filename": "tran-nhom-to-ong.jpg",
+      "section": "Solution - Ceiling",
+      "dimensions": "1200x900px",
+      "max_size": "300KB",
+      "priority": "HIGH",
+      "prompt": "Close-up architectural detail shot of aluminum honeycomb ceiling panels from below, showing the geometric hexagonal structure, champagne gold metallic finish, precise craftsmanship, commercial interior setting, professional lighting highlighting the material texture, shallow depth of field focusing on honeycomb pattern, clean modern aesthetic, high-end construction materials",
+      "keywords": [
+        "aluminum honeycomb",
+        "ceiling detail",
+        "hexagonal pattern",
+        "metallic texture",
+        "geometric structure",
+        "architectural detail",
+        "premium materials",
+        "modern construction"
+      ],
+      "style_notes": "Upward angle showing ceiling detail, focus on honeycomb structure and material quality",
+      "midjourney_prompt": "architectural detail photography, aluminum honeycomb ceiling panel close-up, hexagonal geometric pattern, champagne gold metallic finish, shot from below looking up, professional commercial photography, precise craftsmanship details, clean modern aesthetic, ultra-sharp, material focus --ar 4:3 --v 6 --style raw",
+      "dall_e_prompt": "Professional architectural detail photography of aluminum honeycomb ceiling panels. Shot from below at an upward angle, showcasing the precise hexagonal honeycomb structure, champagne metallic finish, clean geometric patterns, high-end material quality, commercial interior setting, professional lighting, 4:3 aspect ratio"
+    },
+    
+    {
+      "id": 3,
+      "filename": "vach-nhom.jpg",
+      "section": "Solution - Wall/Partition",
+      "dimensions": "1200x900px",
+      "max_size": "300KB",
+      "priority": "HIGH",
+      "prompt": "Modern architectural facade featuring aluminum decorative wall panels, vertical linear patterns, champagne and dark grey tones, geometric precision, commercial building exterior or interior partition wall, natural daylight, clean contemporary design, depth and dimension visible in the paneling, professional architectural photography",
+      "keywords": [
+        "aluminum wall panels",
+        "decorative partition",
+        "geometric patterns",
+        "modern facade",
+        "linear design",
+        "commercial architecture",
+        "contemporary style",
+        "material depth"
+      ],
+      "style_notes": "Show both architectural scale and detail, emphasize depth and layering of aluminum panels",
+      "midjourney_prompt": "architectural photography, modern aluminum decorative wall partition system, vertical linear panels, champagne gold and dark grey tones, geometric precision, commercial interior space, natural lighting creating shadows and depth, contemporary minimalist design, professional photography --ar 4:3 --v 6 --style raw",
+      "dall_e_prompt": "Professional architectural photograph of a modern aluminum wall partition system. Features: vertical aluminum panels with linear geometric patterns, champagne and grey metallic finishes, commercial interior or exterior setting, natural lighting showing depth and dimension, contemporary minimalist aesthetic, clean design, 4:3 aspect ratio"
+    },
+    
+    {
+      "id": 4,
+      "filename": "lam-nhom.jpg",
+      "section": "Solution - Louvers",
+      "dimensions": "1200x900px",
+      "max_size": "300KB",
+      "priority": "HIGH",
+      "prompt": "Building facade with horizontal aluminum louvers creating shadow patterns, modern sun shading system, metallic champagne finish, architectural exterior photography, blue sky background, geometric repetition, clean lines casting parallel shadows, contemporary commercial architecture, natural outdoor lighting, professional architectural photography",
+      "keywords": [
+        "aluminum louvers",
+        "sun shading",
+        "horizontal slats",
+        "facade design",
+        "shadow patterns",
+        "outdoor architecture",
+        "modern building",
+        "geometric rhythm"
+      ],
+      "style_notes": "Outdoor shot, show functionality (sun control) and aesthetic value, natural lighting essential",
+      "midjourney_prompt": "architectural exterior photography, modern building facade with horizontal aluminum louver sun shading system, champagne metallic finish, geometric parallel lines, casting dynamic shadows, blue sky, clean contemporary design, professional commercial photography, natural daylight --ar 4:3 --v 6 --style raw",
+      "dall_e_prompt": "Professional architectural photograph of a modern building facade featuring horizontal aluminum louvers. Champagne metallic finish, sun shading system creating beautiful shadow patterns, clean geometric repetition, blue sky background, contemporary commercial architecture, natural outdoor lighting, 4:3 aspect ratio"
+    },
+    
+    {
+      "id": 5,
+      "filename": "decor-nhom.jpg",
+      "section": "Solution - Custom Decor",
+      "dimensions": "1200x900px",
+      "max_size": "300KB",
+      "priority": "HIGH",
+      "prompt": "Artistic close-up of custom laser-cut aluminum decorative panel with intricate geometric or organic pattern, backlit to show detail and craftsmanship, champagne gold metallic finish, installed as wall art or room divider, luxury interior setting, professional product photography highlighting precision and artistic value of custom aluminum work",
+      "keywords": [
+        "custom aluminum decor",
+        "laser-cut pattern",
+        "decorative panel",
+        "artistic detail",
+        "precision craftsmanship",
+        "backlit design",
+        "luxury interior",
+        "geometric art"
+      ],
+      "style_notes": "Focus on craftsmanship and custom design capabilities, artistic presentation",
+      "midjourney_prompt": "luxury interior product photography, custom laser-cut aluminum decorative panel, intricate geometric pattern, backlit to show detail, champagne gold metallic finish, precision craftsmanship, artistic wall installation, high-end commercial space, professional photography, ultra-detailed --ar 4:3 --v 6 --style raw",
+      "dall_e_prompt": "Professional product photography of custom laser-cut aluminum decorative panel. Features: intricate geometric or organic pattern, backlit for dramatic effect, champagne metallic finish, precision craftsmanship details, luxury interior installation, artistic presentation, high-end material quality, 4:3 aspect ratio"
+    },
+    
+    {
+      "id": 6,
+      "filename": "project-1.jpg",
+      "section": "Gallery - Project 1 (Large)",
+      "dimensions": "1600x900px",
+      "max_size": "300KB",
+      "priority": "CRITICAL",
+      "prompt": "Wide-angle professional photography of a completed luxury furniture showroom interior, featuring aluminum honeycomb ceiling, aluminum wall panels, modern minimalist design, elegant product displays, warm ambient lighting, champagne metallic accents, black and grey color scheme, high-end commercial space, magazine-quality interior photography, human scale visible",
+      "keywords": [
+        "luxury showroom",
+        "furniture retail",
+        "aluminum ceiling",
+        "completed project",
+        "commercial interior",
+        "modern design",
+        "professional photography",
+        "high-end space"
+      ],
+      "style_notes": "Showcase a complete finished project, hero image for portfolio",
+      "midjourney_prompt": "professional interior photography, luxury furniture showroom with aluminum honeycomb ceiling and wall panels, modern minimalist design, elegant product displays, warm lighting, champagne and dark grey tones, high-end commercial retail space, wide angle, architectural digest quality --ar 16:9 --v 6 --style raw",
+      "dall_e_prompt": "Professional wide-angle interior photography of a high-end furniture showroom. Features: aluminum honeycomb ceiling, aluminum decorative wall panels, minimalist modern design, elegant furniture displays, warm ambient lighting with metallic accents, black and champagne color scheme, completed commercial project, 16:9 aspect ratio"
+    },
+    
+    {
+      "id": 7,
+      "filename": "project-2.jpg",
+      "section": "Gallery - Project 2",
+      "dimensions": "1200x900px",
+      "max_size": "300KB",
+      "priority": "MEDIUM",
+      "prompt": "Contemporary office interior with aluminum ceiling system, open workspace design, modern furniture, natural light from windows, aluminum decorative elements, professional business environment, clean minimalist aesthetic, grey and white color palette with metallic accents, architectural interior photography",
+      "keywords": [
+        "modern office",
+        "workspace design",
+        "aluminum ceiling",
+        "corporate interior",
+        "contemporary style",
+        "professional environment",
+        "natural lighting",
+        "business space"
+      ],
+      "style_notes": "Show aluminum application in office setting, professional yet approachable",
+      "midjourney_prompt": "architectural interior photography, modern corporate office with aluminum ceiling system, open workspace, contemporary furniture, natural window light, minimalist design, grey white and champagne tones, professional business environment, clean aesthetic --ar 4:3 --v 6 --style raw",
+      "dall_e_prompt": "Professional architectural photograph of a contemporary office interior. Features: aluminum ceiling panels, modern open workspace design, natural lighting from large windows, minimalist furniture, grey and white color scheme with champagne metallic accents, clean professional environment, 4:3 aspect ratio"
+    },
+    
+    {
+      "id": 8,
+      "filename": "project-3.jpg",
+      "section": "Gallery - Project 3",
+      "dimensions": "1200x900px",
+      "max_size": "300KB",
+      "priority": "MEDIUM",
+      "prompt": "Tranquil spa or wellness center interior featuring aluminum decorative ceiling, soft ambient lighting, minimalist zen design, natural materials combined with metallic accents, calm atmosphere, luxury wellness space, professional hospitality photography, serene color palette with warm metallic touches",
+      "keywords": [
+        "spa interior",
+        "wellness center",
+        "aluminum ceiling",
+        "zen design",
+        "hospitality space",
+        "luxury wellness",
+        "calm atmosphere",
+        "natural materials"
+      ],
+      "style_notes": "Emphasize calm, luxury, and the combination of natural with metallic materials",
+      "midjourney_prompt": "luxury hospitality photography, spa wellness center interior with aluminum decorative ceiling, soft ambient lighting, minimalist zen design, natural materials, calm serene atmosphere, champagne metallic accents, professional photography, tranquil mood --ar 4:3 --v 6 --style raw",
+      "dall_e_prompt": "Professional hospitality photography of a luxury spa or wellness center. Features: aluminum decorative ceiling panels, soft warm lighting, minimalist zen design, natural materials with metallic accents, tranquil atmosphere, high-end wellness space, serene color palette, 4:3 aspect ratio"
+    },
+    
+    {
+      "id": 9,
+      "filename": "project-4.jpg",
+      "section": "Gallery - Project 4",
+      "dimensions": "1200x900px",
+      "max_size": "300KB",
+      "priority": "MEDIUM",
+      "prompt": "Modern luxury residential interior, living room or dining area with aluminum honeycomb ceiling feature, contemporary furniture, large windows with natural light, elegant home design, warm sophisticated atmosphere, high-end residential architecture, professional real estate photography style",
+      "keywords": [
+        "luxury home",
+        "residential interior",
+        "living room",
+        "aluminum ceiling",
+        "contemporary design",
+        "elegant home",
+        "natural light",
+        "sophisticated space"
+      ],
+      "style_notes": "Show aluminum in upscale residential context, warm and inviting yet modern",
+      "midjourney_prompt": "professional real estate photography, luxury modern home interior with aluminum honeycomb ceiling feature, contemporary living space, elegant furniture, natural window light, warm sophisticated atmosphere, high-end residential design, clean aesthetic --ar 4:3 --v 6 --style raw",
+      "dall_e_prompt": "Professional real estate photography of a luxury modern home interior. Features: aluminum honeycomb ceiling panels, contemporary living or dining space, elegant furniture, large windows with natural lighting, warm sophisticated atmosphere, high-end residential design, 4:3 aspect ratio"
+    },
+    
+    {
+      "id": 10,
+      "filename": "project-5.jpg",
+      "section": "Gallery - Project 5 (Large)",
+      "dimensions": "1600x900px",
+      "max_size": "300KB",
+      "priority": "HIGH",
+      "prompt": "Stunning boutique hotel lobby or reception area, featuring dramatic aluminum ceiling installation, luxury hospitality design, sophisticated lighting design, marble and metal materials, elegant furniture arrangement, professional hospitality photography, five-star quality, impressive architectural space",
+      "keywords": [
+        "boutique hotel",
+        "hotel lobby",
+        "aluminum ceiling",
+        "luxury hospitality",
+        "dramatic design",
+        "sophisticated lighting",
+        "five-star interior",
+        "impressive space"
+      ],
+      "style_notes": "Portfolio hero image, show most impressive and dramatic aluminum installation",
+      "midjourney_prompt": "professional hospitality photography, boutique hotel lobby with dramatic aluminum ceiling installation, luxury five-star design, sophisticated lighting, marble and champagne metal materials, elegant furniture, impressive architectural space, wide angle, magazine quality --ar 16:9 --v 6 --style raw",
+      "dall_e_prompt": "Professional hospitality photography of a boutique hotel lobby or reception. Features: dramatic aluminum ceiling installation, luxury five-star design, sophisticated ambient lighting, marble and champagne metallic materials, elegant furniture arrangement, impressive architectural scale, 16:9 aspect ratio"
+    }
+  ],
+  
+  "generation_tips": {
+    "general": [
+      "Always emphasize 'professional photography' or 'architectural photography' in prompts",
+      "Specify lighting conditions clearly (natural, ambient, professional)",
+      "Include material details: 'champagne aluminum', 'metallic finish', 'honeycomb structure'",
+      "Mention style: 'minimalist', 'contemporary', 'luxury', 'clean lines'",
+      "Add quality markers: 'magazine quality', 'commercial photography', 'ultra-detailed'"
+    ],
+    "midjourney": [
+      "Use --ar for aspect ratio (16:9 for hero, 4:3 for others)",
+      "Use --v 6 for latest version",
+      "Use --style raw for more photographic results",
+      "Can add --q 2 for higher quality",
+      "Use /describe on similar images to learn better prompts"
+    ],
+    "dall_e": [
+      "Be specific about materials and finishes",
+      "Mention aspect ratio in prompt",
+      "Use 'professional photography' to avoid illustrated style",
+      "Keep prompts clear and well-structured",
+      "Specify lighting and mood explicitly"
+    ],
+    "alternative_sources": [
+      "Unsplash: Search 'aluminum architecture', 'modern ceiling', 'metal interior'",
+      "Pexels: Search 'commercial interior', 'modern office', 'luxury hotel'",
+      "Shutterstock/Adobe Stock: Search 'aluminum panels', 'honeycomb ceiling', 'architectural metal'",
+      "Archdaily: Browse for real architectural photography inspiration"
+    ]
+  },
+  
+  "optimization_workflow": [
+    "1. Generate/download images at high resolution",
+    "2. Crop to exact dimensions needed",
+    "3. Adjust brightness/contrast if needed (ensure good contrast for overlays)",
+    "4. Compress using TinyPNG or Squoosh",
+    "5. Target: <300KB for most, <500KB for hero",
+    "6. Rename exactly as specified in filenames",
+    "7. Place in /images/ folder",
+    "8. Test on website and verify loading"
+  ],
+  
+  "fallback_strategy": {
+    "if_ai_generated_not_satisfactory": [
+      "Use stock photography from premium sources",
+      "Hire photographer for on-site project photography",
+      "Use manufacturer sample images (with permission)",
+      "Combine multiple stock images in Photoshop",
+      "Use placeholder images initially, replace gradually"
+    ],
+    "temporary_placeholders": [
+      "https://images.unsplash.com/photo-1497366216548-37526070297c (modern office)",
+      "https://images.unsplash.com/photo-1497366811353-6870744d04b2 (office space)",
+      "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6 (spa interior)",
+      "https://images.unsplash.com/photo-1618221469555-7f3ad97540d6 (hotel lobby)"
+    ]
+  }
+}
